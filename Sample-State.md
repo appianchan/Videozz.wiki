@@ -1,4 +1,4 @@
-{
+`{
     entities: {
         videos: {
             1: {
@@ -95,4 +95,4 @@
             CreatingReplyForm: ["Your reply cannot be blank"]
   },
     session: { currentUserId: 29 }
-}
+}`
