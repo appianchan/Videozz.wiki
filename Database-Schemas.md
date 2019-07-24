@@ -36,6 +36,7 @@
 |             |           |                                |
 |             |           |                                |
 
+
 #VideoComments
 
 | column type | data type | details                        |
@@ -47,9 +48,12 @@
 | updated_at  | datetime  | not null                       |
 |             |           |                                |
 |             |           |                                |
+
 Should be the same as likes since both are tied to the video and the user that created either the like or the comment.
 
 #VideoReplyToComments
+
+
 | column type | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
