@@ -24,7 +24,7 @@
 |             |           |                                |
 
 
-#VideoLikes
+# VideoLikes
 
 | column type | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -37,7 +37,7 @@
 |             |           |                                |
 
 
-#VideoComments
+# VideoComments
 
 | column type | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -51,7 +51,7 @@
 
 Should be the same as likes since both are tied to the video and the user that created either the like or the comment.
 
-#VideoReplyToComments
+# VideoReplyToComments
 
 
 | column type | data type | details                        |
