@@ -23,7 +23,9 @@
 |             |           |                                |
 |             |           |                                |
 
+
 #VideoLikes
+
 | column type | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -35,6 +37,7 @@
 |             |           |                                |
 
 #VideoComments
+
 | column type | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
