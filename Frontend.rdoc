@@ -16,6 +16,7 @@ Everything under this line will be rendered in the main component depending on t
    * ProfileComponent
    * UserVideoIndex(users own videos)
    * Navigation components(home, playlists, etc.)
+   * PlaylistComponent
 * /videos/new
    * VideoForm
 * /videos/:videoId
@@ -23,7 +24,6 @@ Everything under this line will be rendered in the main component depending on t
    * LikesComponent
    * CommentsComponent
    * RepliesComponent
-   * PlaylistComponent
 * /videos/:videoId/edit
    * VideoForm
 * /videos/:videoId/comments/new
@@ -34,4 +34,7 @@ Everything under this line will be rendered in the main component depending on t
    * ReplyForm
 * /videos/:videoId/comments/:commentId/reply/:replyId/edit
    * ReplyForm
+
+Playlist route for liked videos (if this is possible)
+* /users/:userId/likes
 
